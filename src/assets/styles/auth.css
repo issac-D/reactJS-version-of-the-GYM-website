@@ -1,0 +1,51 @@
+/* Centering Container */
+.auth-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh; /* Takes up most of the screen */
+    padding: 20px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 420px;
+    background-color: var(--card-bg, #fff);
+    border: 1px solid var(--input-border, #dee2e6);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    padding: 2.5rem;
+    transition: background-color 0.3s ease;
+}
+
+/* Input Groups */
+.input-group-text {
+    background-color: transparent;
+    border-right: none;
+    color: var(--text-muted, #6c757d);
+}
+
+.form-control {
+    border-left: none;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: var(--primary-color, #51CCF9);
+}
+
+.input-group:focus-within .input-group-text {
+    border-color: var(--primary-color, #51CCF9);
+    color: var(--primary-color, #51CCF9);
+}
+
+/* Links */
+.auth-link {
+    text-decoration: none;
+    color: var(--text-muted, #6c757d);
+    transition: color 0.2s;
+}
+
+.auth-link:hover {
+    color: var(--primary-color, #51CCF9);
+}

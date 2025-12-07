@@ -1,0 +1,91 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "role": "user",
+      "fullName": "Abebe Kebede",
+      "email": "abebe@example.com",
+      "phone": "0911223344",
+      "gender": "Male",
+      "password": "password123",
+      "profileImage": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+P+/HgAFhAJ/wlseKgAAAABJRU5ErkJggg==",
+      "isUniversityMember": true,
+      "universityId": "DBU/1234/12",
+      "department": "Computer Science",
+      "membershipId": "DBU-2025-0001",
+      "discountPercentage": 20,
+      "membershipType": "Monthly",
+      "membershipStatus": "active",
+      "joinDate": "2025-11-01",
+      "expiryDate": "2025-12-01",
+      "paymentStatus": "Paid"
+    },
+    {
+      "id": 2,
+      "role": "user",
+      "fullName": "Sarah Jones",
+      "email": "sarah@example.com",
+      "phone": "0922334455",
+      "gender": "Female",
+      "password": "userpass",
+      "profileImage": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+P+/HgAFhAJ/wlseKgAAAABJRU5ErkJggg==",
+      "isUniversityMember": false,
+      "nationalId": "NAT-987654",
+      "address": "Kebele 04, Debre Berhan",
+      "membershipId": "EXT-2025-0002",
+      "discountPercentage": 0,
+      "membershipType": "1 Year",
+      "membershipStatus": "active",
+      "joinDate": "2025-01-01",
+      "expiryDate": "2026-01-01",
+      "paymentStatus": "Paid"
+    }
+  ],
+  "admins": [
+    {
+      "id": 1,
+      "role": "admin",
+      "fullName": "System Administrator",
+      "username": "admin",
+      "email": "admin@admin",
+      "phone": "0900000000",
+      "password": "admin",
+      "profileImage": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+P+/HgAFhAJ/wlseKgAAAABJRU5ErkJggg==",
+      "position": "General Manager",
+      "themePreference": "light"
+    }
+  ],
+  "settings": {
+    "systemName": "DBU Gym Management System",
+    "maintenanceMode": false,
+    "language": "en",
+    "timezone": "UTC+3",
+    "twoFA": false,
+    "passwordPolicy": {
+      "minLength": 8,
+      "specialChars": true,
+      "expiryDays": 90
+    },
+    "sessionTimeout": 30,
+    "maxLoginAttempts": 3,
+    "emailNotifications": true,
+    "smsNotifications": false,
+    "senderEmail": "noreply@dbugym.com",
+    "apiKey": "sk_live_123456789",
+    "theme": "light",
+    "accentColor": "#51CCF9",
+    "layoutStyle": "comfortable",
+    "autoBackup": true,
+    "backupFrequency": "daily",
+    "defaultPricing": {
+      "monthly": 300,
+      "threeMonths": 800,
+      "sixMonths": 1500,
+      "yearly": 2500
+    },
+    "openingHours": "Mon-Fri: 6am - 10pm, Sat-Sun: 8am - 6pm",
+    "announcementMessage": "Welcome to DBU Gym! Please note maintenance on Sunday."
+  },
+  "logs": [],
+  "passwordResets": []
+}
